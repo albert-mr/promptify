@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [3.12.0] - 2026-11-29
+
+### Changed
+- Jev templates now pair a Choice whose options may not fit with a companion Noul instead of an `other` option, and pair a Box with a Noul that checks the target is present. Supplied labels are still kept.
+- Claude prompts for agents that handle payments or account records, and for applications asked about medicine doses, now point to Anthropic's published blocks instead of improvised wording.
+- Per-message effort notes link the new page and list its current platforms.
+- Regression scenarios J16 and N19.
+
 ## [3.11.0] - 2026-11-23
 
 ### Added

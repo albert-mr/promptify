@@ -2,6 +2,19 @@
 
 Newest first. Entries describe the releases they were written for and are not runtime guidance.
 
+## Changed pages — 2026-11-29
+
+The upstream check flagged six pages. No new model IDs.
+
+| Page | Finding | Result in Promptify |
+| --- | --- | --- |
+| [Claude best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) | Compared with a 2026-10-30 archive copy. New section with a payments, account numbers, and financial records block to copy word for word; the medication dosing section gained a Fable 5.2 entry with the same text as the shared block. Other edits were model lists and SDK samples. | Shared principles point to both blocks and say to fetch them or leave a named placeholder. The blocks are not bundled because they are long and must be exact. |
+| [Effort](https://platform.claude.com/docs/en/build-with-claude/effort) | Per-message effort moved to [its own page](https://platform.claude.com/docs/en/build-with-claude/effort-per-message), whose availability table adds Claude Platform on AWS and Microsoft Foundry. On Amazon Bedrock it lists Fable 5.1 and Opus 5.5, with Fable 5.2 under `bedrock-runtime` only. Fable 5.2 effort advice matches the reference. | Integration note relinked and its platform list corrected. |
+| Gemini 4 [Carbon](https://ai.google.dev/gemini-api/docs/whats-new-gemini-4-carbon), [Neon](https://ai.google.dev/gemini-api/docs/whats-new-gemini-4-neon), [Hydrogen](https://ai.google.dev/gemini-api/docs/whats-new-gemini-4-hydrogen) | Read apart from code samples and pricing tables. No earlier copy was available to diff. Every claim in the Google reference still matches. | No change. |
+| [TypeSafe primitives](https://docs.typesafe.ai/primitives) | Read in full, with the [companion Noul](https://docs.typesafe.ai/patterns/companion-noul) pattern it links. A Choice always picks an option, and TypeSafe now recommends a companion Noul over an `other` option; a Box always returns a location and should be paired with a Noul. The [Choice](https://docs.typesafe.ai/primitives/choice) page still shows `other` options and mentions the Noul as an alternative. | Reference updated for options Promptify designs; supplied labels are kept. |
+
+Gaps: the best-practices and effort pages were read as diffs plus their new sections, not reread in full, so Claude Reviewed dates stay at 2026-11-10. The archive copy predates that review, so some differences were already covered. Argon's page was unchanged and not reread. The Carbon developer guide is still unread.
+
 ## Google added — 2026-11-23
 
 Google is now a maintained provider. Its catalog lists four Gemini 4 text models with no shutdown date: Argon (2026-10-13), Carbon (2026-11-10), Hydrogen (2026-11-12), and Neon (2026-11-18). Gemini 3.8 Flash and 3.6 Flash are labeled previous-generation, and Gemini 3.5 Flash-Lite predates Gemini 4, so they stay outside maintained coverage. Read in full: the four what's-new pages apart from their code samples and pricing tables, and the Gemini 3 and agentic-workflow sections of the prompt guide. Read in part: the earlier general sections of the prompt guide, the thinking guide (levels, token limits, signatures, best practices), choosing a model, latest models, deprecations, release notes back to October 13, and the opening of the Decisions API guide. Not read: the long decode guide, which is linked for reference only. [Catalog](https://ai.google.dev/gemini-api/docs/models), [release notes](https://ai.google.dev/gemini-api/docs/changelog), [deprecations](https://ai.google.dev/gemini-api/docs/deprecations), [prompt guide](https://ai.google.dev/gemini-api/docs/prompting-strategies).
