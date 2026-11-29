@@ -36,6 +36,7 @@ PAGES = [
     f"{PROMPTING}/prompting-claude-sonnet-5-5.md",
     f"{PROMPTING}/prompting-claude-haiku-5-5.md",
     f"{ANTHROPIC}/build-with-claude/effort.md",
+    f"{ANTHROPIC}/build-with-claude/effort-per-message.md",
     f"{ANTHROPIC}/build-with-claude/preserved-thinking.md",
     f"{GOOGLE}/prompting-strategies.md.txt",
     f"{GOOGLE}/whats-new-gemini-4-carbon.md.txt",
